@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Cove — One Day of Fishing</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b2233; }
+  #pond { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  #sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="pond" aria-label="Lantern Cove fishing game. Hold and release Space or the mouse to cast, press again when a fish bites, then hold to reel while watching the tension meter."></canvas>
+<p id="sr" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
